@@ -1,4 +1,4 @@
-# General design
+# General Design
 
 [Basic Web Server] -> [Function Manager] -> [Custom functions]
 
@@ -12,3 +12,7 @@
 
 **_Just add a new function to the code accepting the parameters_**
 
+# Security
+This driver could be open to abuse and as such steps have been taken to limit this effect.
+* Only accepts the request from 127.0.0.1 (local interface).
+* Required matching passpharse that is configured for the driver being sent in the request (to be implemented)
