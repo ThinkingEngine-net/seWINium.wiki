@@ -1,1 +1,1 @@
-[Goto Logic-Worx](http://logic-worx.com)
+[Go to ThinkingEngine](http://thinkingengine.net)
