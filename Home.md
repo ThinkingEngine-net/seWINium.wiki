@@ -3,4 +3,6 @@
 The aim of this project is to create a Windows GUI Tets driver for thick client testing.  It is specifically being built to allow integration into the Behat framework.
 
 
-http://wiki.thinkingengine.net/doku.php?id=wiki:sewinium[Go to our Wiki for more information.]
+[t](u)
+
+[Go to our Wiki for more information.](http://wiki.thinkingengine.net/doku.php?id=wiki:sewinium)
