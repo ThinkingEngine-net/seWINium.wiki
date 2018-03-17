@@ -1,4 +1,4 @@
-# Welcome to the seWINium wiki!
+# Welcome to the seWINium!
 
 The aim of this project is to create a Windows GUI Tets driver for thick client testing.  It is specifically being built to allow integration into the Behat framework.
 
